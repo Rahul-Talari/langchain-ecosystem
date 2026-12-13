@@ -1,36 +1,21 @@
-EMBEDDINGS
-→ Converts text into numerical vectors that capture meaning; used for semantic search, similarity and clustering.
+# Embeddings
+> Embeddings convert text into numerical vectors that capture meaning.
 
+**Used for:** semantic search · similarity · clustering · classification · retrieval
+**Worked examples** (one-hot, BoW, TF-IDF, N-grams): [NLP_to_LLM.md](../../NLP_to_LLM.md#explanations)
 
-1. Frequency-Based
-   → Type      : Sparse vectors | Word/Sentence/Document level
-   → Techniques: Bag of Words (BoW), TF-IDF, N-grams
-   → Based mainly on word frequency; high-dimensional with limited semantic understanding.
+## 1. Embedding Types
+| Type                 | Vector        | Level                    | Techniques                                                | Characteristics                                                                     |
+| -------------------- | ------------- | ------------------------ | --------------------------------------------------------- | ----------------------------------------------------------------------------------- |
+| Frequency-based      | Sparse        | Word, sentence, document | One-hot, BoW, TF-IDF, N-grams                             | Uses word frequency; limited semantic understanding                                 |
+| Neural network-based | Dense, static | Word                     | Word2Vec (CBOW, Skip-gram), GloVe, FastText, Avg Word2Vec | Learns semantic relationships from word statistics                                  |
+| Contextual           | Dense         | Word or token            | ELMo (BiLSTM), BERT, RoBERTa (transformer)                | Changes representation based on surrounding context                                 |
+| Sentence/document    | Dense         | Sentence or document     | SBERT, Sentence Transformers                              | Represents larger text units for similarity and search                              |
+| LLM-based            | Dense         | Various                  | Modern models: E5, BGE, Nomic Embed                       | Strong semantic, contextual, and multilingual representations for retrieval and RAG |
 
-2. Neural Network-Based
-   → Type      : Dense vectors | Static word level
-   → Techniques: Word2Vec, GloVe, FastText
-   → Learns semantic relationships from surrounding word statistics.
+## 2. Customization
+**Fine-tuning:** Adapts a pre-trained embedding model to domain-specific tasks.
 
-3. Contextual Embeddings
-   → Type      : Dense vectors | Contextual word/token level
-   → Techniques: ELMo, BERT, RoBERTa
-   → Representation changes according to the surrounding context.
-
-4. Sentence / Document Embeddings
-   → Type      : Dense vectors | Sentence/Document level
-   → Techniques: SBERT, Sentence Transformers
-   → Produces a single vector representing larger text units; useful for semantic similarity/search.
-
-5. LLM-Based Embeddings
-   → Type      : Dense vectors | Modern, various text levels
-   → Techniques: Modern embedding models
-   → Provides strong semantic, contextual and multilingual representations; commonly optimized for retrieval/RAG.
-
-6. Customized Embeddings
-   → Technique : Fine-tuning
-   → Adapts a pre-trained embedding model to domain-specific tasks.
-
-7. Evaluation / Benchmark
-   → MTEB (Massive Text Embedding Benchmark)
-   → Benchmarks embedding models across retrieval, classification, clustering, semantic similarity, etc. 
+## 3. Evaluation
+**MTEB — Massive Text Embedding Benchmark** · 🔗 [Leaderboard](https://huggingface.co/spaces/mteb/leaderboard)
+Benchmarks embedding performance across tasks such as: Retrieval · Classification · Clustering · Semantic similarity
