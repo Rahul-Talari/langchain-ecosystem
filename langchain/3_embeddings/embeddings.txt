@@ -33,4 +33,4 @@ EMBEDDINGS
 
 7. Evaluation / Benchmark
    → MTEB (Massive Text Embedding Benchmark)
-   → Benchmarks embedding models across retrieval, classification, clustering, semantic similarity, etc.
+   → Benchmarks embedding models across retrieval, classification, clustering, semantic similarity, etc. 
