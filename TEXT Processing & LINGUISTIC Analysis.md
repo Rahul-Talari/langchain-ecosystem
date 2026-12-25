@@ -21,10 +21,11 @@
        - BoW (Word frequency)
        - TF-IDF (Word importance)
        - N-Grams (Local word order and phrases)
+       - FastText
 
 
     2. **ML-BASED STATIC WORD EMBEDDINGS**        : Dense vectors | Word level | Fixed representations learned from word relationships
-       - Word2Vec (CBOW, Skip-gram), GloVe, FastText
+       - Word2Vec (CBOW, Skip-gram), GloVe
        - Average Word2Vec
 
 
@@ -239,4 +240,27 @@ NER                : Identifying and classifying entities in text, such as names
 
             S1 → [1, 1, 1, 1, 1, 1, 0, 0]
             S2 → [1, 1, 0, 1, 1, 0, 1, 1]
+
+
+
+**Word2Vec**:    It is a word embedding technique that uses a shallow ANN to learn semantic relationships & associations between words from a large text corpus. 
+             Once trained, it converts words into numerical vectors (embeddings).
+
+
+            **Common capabilities after training (both CBOW and Skip-gram):**
+                1. Identify semantically similar words, synonyms, and related words.
+                2. Measure word similarity using cosine similarity.
+                3. Performs word analogy tasks (King − Man + Woman ≈ Queen)
+
+
+
+            **Architectures:**
+                - **CBOW (Continuous Bag of Words):** Predicts a target word using surrounding context words.
+                - **Skip-gram:** Predicts surrounding context words using a target word.
+
+
+ 
+            **Implementation:**
+                - Use pretrained Word2Vec models.
+                - Train a custom Word2Vec model from scratch using your own text corpus.
 
